@@ -31,7 +31,9 @@ Hex generated in _build by executing `make` in below path isn't working (single 
 ```
 1. /Users/ravitejareddy/Google\ Drive/nrf51822_development/nRF51_SDK_8.1.0_b6ed55f/examples/ble_peripheral/ble_app_hrs/pca10028/s110/armgcc/_build/nrf51422_xxac_s110.hex
 
-2. Users/ravitejareddy/Google\ Drive/nrf51822_development/nRF51_SDK_8.1.0_b6ed55f/examples/ble_peripheral/ble_app_beacon/pca10028/s110/armgcc/_build/nrf51422_xxac_s110.hex 
+2. /Users/ravitejareddy/Google\ Drive/nrf51822_development/nRF51_SDK_8.1.0_b6ed55f/examples/ble_peripheral/ble_app_hrs/pca10028/s110_with_dfu/armgcc/_build/nrf51422_xxac_s110.hex
+
+3. /Users/ravitejareddy/Google\ Drive/nrf51822_development/nRF51_SDK_8.1.0_b6ed55f/examples/ble_peripheral/ble_app_beacon/pca10028/s110/armgcc/_build/nrf51422_xxac_s110.hex 
 ```
 
 * Combine the softdevice hex with application hex
