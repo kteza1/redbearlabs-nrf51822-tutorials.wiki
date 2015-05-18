@@ -1,0 +1,1 @@
+https://devzone.nordicsemi.com/question/35513/sdk-80-using-for-nrf51822/
