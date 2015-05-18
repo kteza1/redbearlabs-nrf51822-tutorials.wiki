@@ -46,6 +46,8 @@ This generates `hrs_full.hex`
 
 * Drag and drop the above hex in 'MBED' volume which is mounted when you plugin the board
 
+UPDATE: Just the hex in step 5 is also working. No need to merge. 
+
 REFERENCES:
 
 1. http://redbearlab.com/nrf51822-sdk/
